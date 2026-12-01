@@ -1,20 +1,25 @@
 # Marketing Manager
 
-Il marketing manager di una PMI italiana: prima conosce l'azienda, poi scrive post, email e annunci in un italiano da professionista, cura l'identità visiva, disegna grafiche e landing page belle, e ogni settimana dice cosa funziona.
+Il marketing manager di una PMI italiana: scopre da solo canali collegati, brand nel Brain e presenza online, poi scrive post, email e annunci in un italiano da professionista, cura l'identità visiva, disegna grafiche e landing page belle, e ogni settimana dice cosa funziona.
 
-_The marketing manager of an Italian SMB: learns the company first, then writes its posts, emails and ads in fluent Italian, keeps its visual identity, designs graphics and beautiful landing pages, and reports what works every week._
+_The marketing manager of an Italian SMB: auto-discovers connected channels, Brain brand files and public presence first, writes posts, emails and ads in fluent Italian, keeps visual identity, builds graphics and landing pages, and reports what works every week._
 
-Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del Portale o da
-**Nuovo agente** in Nadia.
+Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del Portale o da **Nuovo agente** in Nadia.
 
 ## Skill
 
+- `ab-testing`
 - `ad-creative`
 - `ads`
 - `ai-seo`
+- `analytics`
+- `churn-prevention`
+- `co-marketing`
 - `competitor-profiling`
+- `competitors`
 - `content-strategy`
 - `contesto-aziendale`
+- `conversion-tracking`
 - `copy-editing`
 - `copywriting`
 - `cro`
@@ -22,14 +27,25 @@ Modello di agente per Nadia, l'app di nadicode. Si installa dalla Libreria del P
 - `design-md`
 - `direzione-artistica`
 - `emails`
+- `events`
 - `landing-page`
+- `launch`
+- `lead-magnets`
+- `marketing-ideas`
 - `marketing-italia`
 - `marketing-plan`
+- `marketing-psychology`
 - `metodo-marketing`
+- `offers`
+- `pricing`
+- `product-marketing`
+- `public-relations`
 - `referrals`
 - `schema`
 - `seo-audit`
+- `site-architecture`
 - `social`
+- `video`
 
 ## Attività pianificate
 
@@ -40,4 +56,4 @@ Arrivano in pausa: si attivano in **Attività pianificate**.
 
 ## Licenza
 
-Vedi [LICENSE](LICENSE).
+Vedi [LICENSE](LICENSE). Le skill derivate da `coreyhaines31/marketingskills` mantengono la loro licenza MIT nel rispettivo file `LICENSE`.

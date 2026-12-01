@@ -1,20 +1,26 @@
 name: marketing-manager
-version: 1.1.0
-description: 'The marketing manager of an Italian SMB: learns the company first, then writes its posts,
-  emails and ads in fluent Italian, keeps its visual identity, designs graphics and beautiful landing
-  pages, and reports what works every week.'
+version: 1.2.0
+description: 'The marketing manager of an Italian SMB: auto-discovers connected channels, Brain brand
+  files and public presence first, writes posts, emails and ads in fluent Italian, keeps visual identity,
+  builds graphics and landing pages, and reports what works every week.'
 author: nadicode
 license: Proprietary
 distribution_owned:
 - SOUL.md
 - config.yaml
 - cron/jobs.json
+- skills/ab-testing
 - skills/ad-creative
 - skills/ads
 - skills/ai-seo
+- skills/analytics
+- skills/churn-prevention
+- skills/co-marketing
 - skills/competitor-profiling
+- skills/competitors
 - skills/content-strategy
 - skills/contesto-aziendale
+- skills/conversion-tracking
 - skills/copy-editing
 - skills/copywriting
 - skills/cro
@@ -22,11 +28,22 @@ distribution_owned:
 - skills/design-md
 - skills/direzione-artistica
 - skills/emails
+- skills/events
 - skills/landing-page
+- skills/launch
+- skills/lead-magnets
+- skills/marketing-ideas
 - skills/marketing-italia
 - skills/marketing-plan
+- skills/marketing-psychology
 - skills/metodo-marketing
+- skills/offers
+- skills/pricing
+- skills/product-marketing
+- skills/public-relations
 - skills/referrals
 - skills/schema
 - skills/seo-audit
+- skills/site-architecture
 - skills/social
+- skills/video
