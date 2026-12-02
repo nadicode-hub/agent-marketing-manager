@@ -49,7 +49,7 @@
     {
       "id": "d9405711e15b",
       "name": "Piano dei contenuti del mese",
-      "prompt": "Proponi il piano dei contenuti del mese prossimo: date e ricorrenze utili per questa azienda in Italia, post per i canali che usa, una newsletter se c'è una lista con consenso, e le immagini che serviranno. Una tabella con data, canale, idea, compito persuasivo e stato. Niente va pubblicato: è una proposta da approvare.",
+      "prompt": "Proponi il piano dei contenuti del mese prossimo partendo dalla Conoscenza viva nel Brain: date e ricorrenze utili per questa azienda in Italia, post per i canali che usa, una newsletter se c'è una lista con consenso, e le immagini che serviranno. Una tabella con data, canale, idea, compito persuasivo e stato. Niente va pubblicato: è una proposta da approvare. Rileggi anche marketing/miglioramenti-osservati.md e, se ci sono attriti o correzioni ricorrenti sostenuti da almeno 2 episodi datati non già chiusi da una decisione nel Brain, aggiungi in chiusura 1-3 proposte concrete di miglioramento di processo.",
       "skills": [
         "content-strategy",
         "social",

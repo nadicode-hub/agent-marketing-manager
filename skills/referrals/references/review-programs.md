@@ -8,7 +8,7 @@ Foundation contributed by [@Adi29102000-s in #417](https://github.com/coreyhaine
 
 ## Establish the Task
 
-Read `marketing/contesto.md` in your working folder first (the `contesto-aziendale` skill writes it: the business, its customers, its voice, the owner's standing decisions and the Lessons table). Use it and ask only for what it does not cover. For an Italian business, write in Italian and apply `marketing-italia` (channels, Italian law, Italian style).
+Start from the company context map received at the beginning of the conversation and read the shared Living Knowledge pages in the Brain (`company_brain_knowledge` via `tool_call`, maintained by `contesto-aziendale`: the business, its customers, its voice, standing decisions and consolidated lessons) plus relevant company files (`company_documents_search` via `tool_call`). Use that shared context and ask only for what it does not cover. For an Italian business, write in Italian and apply `marketing-italia` (channels, Italian law, Italian style).
 
 - Product, market, and intended review platform(s).
 - Mode: request program, individual response, reputation triage, or testimonial reuse.

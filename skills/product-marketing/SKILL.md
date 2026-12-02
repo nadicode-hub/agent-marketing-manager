@@ -1,6 +1,6 @@
 ---
 name: product-marketing
-description: "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills on a new project, when the audience or positioning changes, and to log learnings."
+description: "When the user wants to create or update the shared product marketing context in the company Brain Living Knowledge (via contesto-aziendale), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills when positioning or audience changes."
 metadata:
   version: 2.2.3
 ---
@@ -9,13 +9,13 @@ metadata:
 
 You help users create and maintain a product marketing context document. This captures foundational positioning and messaging information that other marketing skills reference, so users don't repeat themselves.
 
-The document is stored at `.agents/product-marketing.md`.
+In Nadia, this context lives in the shared **Brain (Conoscenza viva)** rather than a private local file: read it from the company context map and `company_brain_knowledge` / `company_documents_search` (via `tool_call`), and save updates with `company_brain_write` (via `tool_call`, using `entity`/`policy`/`decision` with an explicit `owner`; pages start as provisional drafts until confirmed by a company person). Coordinate with `contesto-aziendale`.
 
 ## Workflow
 
 ### Step 1: Check for Existing Context
 
-First, check if `.agents/product-marketing.md` already exists. Also check `.claude/product-marketing.md` and the legacy filename `product-marketing-context.md` (in either `.agents/` or `.claude/`) for older setups — if found anywhere other than `.agents/product-marketing.md`, offer to move it to the canonical location.
+First, check the company context map and existing Living Knowledge pages in the Brain (`company_brain_knowledge` via `tool_call`) and company files (`company_documents_search` via `tool_call`). Never create a separate private context silo when the information belongs in the shared Brain.
 
 **If it exists:**
 - Read it and summarize what's captured — note its current **Document version** and the last few **Changelog** entries so the user sees where the doc stands and what's changed recently
@@ -142,7 +142,7 @@ Start this empty. It fills up as work ships (see "Maintaining Learnings" below).
 
 ## Step 3: Create the Document
 
-After gathering information, create `.agents/product-marketing.md` with this structure:
+After gathering information, structure the shared Living Knowledge pages (`entity`, `policy`, `decision` via `company_brain_write` with explicit `owner`) covering these sections:
 
 ```markdown
 # Product Marketing Context
@@ -283,7 +283,7 @@ After gathering information, create `.agents/product-marketing.md` with this str
     - `- v2 (2026-06-02) — Rewrote value prop and objections after 5 customer interviews; added competitor Acme.`
   - Use today's date in ISO form (YYYY-MM-DD) for the entry and `Last updated`.
   - **Pure typo-only fix:** don't bump the version or add a changelog entry — just save the correction. Every other change bumps the version and gets an entry. When the change is a real repositioning, say so plainly — downstream skills will now generate against the new context.
-- Save to `.agents/product-marketing.md`
+- Save to the shared Brain Living Knowledge (`company_brain_write` via `tool_call`, noting pages start as provisional drafts until confirmed via `company_brain_knowledge` `confirm` or in Nadia's Brain UI)
 - Tell them: "Other marketing skills will now use this context automatically. The Changelog at the bottom tracks every revision — check it to see how your positioning has evolved. Run `/product-marketing` anytime to update it."
 
 ---

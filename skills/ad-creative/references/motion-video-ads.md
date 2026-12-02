@@ -69,7 +69,7 @@ tier is *brand-first*: each style is defined by *slots*, so any company's tokens
 in and the output reads as that brand's own design system.
 
 **The brand slots contract.** Before generating, resolve these from the brand's
-guidelines (or `marketing/contesto.md`):
+guidelines (from `Identita e Brand` and the shared Living Knowledge in the Brain):
 
 - `FIELD` — the neutral ground (brand white/off-white, or brand dark)
 - `INK` — the drawing/type color (brand gray/charcoal, near-black)

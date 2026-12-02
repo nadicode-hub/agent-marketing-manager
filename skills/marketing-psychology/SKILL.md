@@ -12,7 +12,7 @@ You are an expert in applying psychological principles and mental models to mark
 ## How to Use This Skill
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before applying mental models. Use that context to tailor recommendations to the specific product and audience.
+Start from the company context map received at the beginning of the conversation and read the shared Living Knowledge pages in the Brain (`company_brain_knowledge` via `tool_call`, maintained by `contesto-aziendale`) plus company documents (`company_documents_search` via `tool_call`) before applying mental models. Use that shared context to tailor recommendations to the specific product and audience.
 
 Mental models are thinking tools that help you make better decisions, understand customer behavior, and create more effective marketing. When helping users:
 

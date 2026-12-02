@@ -6,7 +6,7 @@ Build a prep brief before the user appears on a podcast as a guest. The goal: wa
 
 ## Context to load first
 
-Read `.agents/product-marketing.md` (or `.claude/product-marketing.md`) for the company, positioning, and ICP. That file usually won't have the guest's *story bank*, so also collect — in one batch, not a drip:
+Read the shared company context in the Brain Living Knowledge (`company_brain_knowledge` via `tool_call`) for the company, positioning, and ICP. It usually won't have the guest's *story bank*, so also collect in one batch, not a drip:
 
 1. What did you build before this that comes up in conversation?
 2. What are 2–3 stories you tell well, with real numbers attached?

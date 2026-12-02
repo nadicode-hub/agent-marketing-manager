@@ -19,7 +19,7 @@ When the user requests Google Ads RSAs (Responsive Search Ads), output MUST comp
 
 ## Medical / CFM compliance (when product context indicates pt-BR medical practice)
 
-Read `marketing/contesto.md` in your working folder first (the `contesto-aziendale` skill writes it: the business, its customers, its voice, the owner's standing decisions and the Lessons table). Use it and ask only for what it does not cover. For an Italian business, write in Italian and apply `marketing-italia` (channels, Italian law, Italian style).
+Start from the company context map received at the beginning of the conversation and read the shared Living Knowledge pages in the Brain (`company_brain_knowledge` via `tool_call`, maintained by `contesto-aziendale`: the business, its customers, its voice, standing decisions and consolidated lessons) plus relevant company files (`company_documents_search` via `tool_call`). Use that shared context and ask only for what it does not cover. For an Italian business, write in Italian and apply `marketing-italia` (channels, Italian law, Italian style).
 
 - Superlatives: `#1`, `melhor`, `o melhor`, `melhor do brasil`, `top`, `referência`
 - Outcome promises: `garantido`, `garantia`, `cura`, `cura definitiva`, `100%`, `resultado garantido`, `livre da dor`

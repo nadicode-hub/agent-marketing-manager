@@ -25,9 +25,9 @@ Invoke this skill when:
 
 ## Where the plan lives
 
-For nadicode's Marketing Manager Agent: the business is the one described in `marketing/contesto.md` in your working folder, and the plan and its progress live in `marketing/piano/` (a `progress.md` there takes the place of `~/marketing-plans/{client-slug}/progress.md` wherever the references name it). The person asks for a plan in their own words; never tell them to type a command.
+For nadicode's Marketing Manager Agent: the business context lives in the shared Brain Living Knowledge (read from the company context map and `company_brain_knowledge` / `company_documents_search` via `tool_call`, maintained by `contesto-aziendale`), and the working plan and its progress live in `marketing/piano/` (a `progress.md` there takes the place of `~/marketing-plans/{client-slug}/progress.md` wherever the references name it). The person asks for a plan in their own words; never tell them to type a command.
 
-**For an Italian SMB**, the startup material in the references (funding stages, ARR, churn, fractional-CMO engagements, the SaaS example) does not apply as written. Measure what a small business lives on: calls, WhatsApp messages, quote requests, bookings, shop visits, average receipt, returning customers, cost per contact. Size the budget on what the owner states in `marketing/contesto.md`, follow `marketing-italia` for channels and law, and write the plan in Italian.
+**For an Italian SMB**, the startup material in the references (funding stages, ARR, churn, fractional-CMO engagements, the SaaS example) does not apply as written. Measure what a small business lives on: calls, WhatsApp messages, quote requests, bookings, shop visits, average receipt, returning customers, cost per contact. Size the budget on what the owner states in the shared Brain Living Knowledge, follow `marketing-italia` for channels and law, and write the plan in Italian.
 
 ## The three phases
 
@@ -129,7 +129,7 @@ If the user already has a separately scored audit, ingest those scores directly 
 ## Cross-references — skills this plan integrates with
 
 1. **`marketing-ideas`** — 139 proven marketing tactics. Section 12 of the plan cross-references every one to AARRR + client status. Detail in `references/idea-cross-reference.md`.
-2. **`contesto-aziendale`** — Sets up the foundational `marketing/contesto.md` context file (positioning, ICP, voice). Read this first; Section 2 (Strategic frame) builds on it.
+2. **`contesto-aziendale`** - Maintains the shared company context in the Brain Living Knowledge (positioning, ICP, voice). Read this first; Section 2 (Strategic frame) builds on it.
 3. **AARRR-stage-specific skills** — `onboarding`, `signup`, `emails`, `referrals`, `pricing`, etc. The "Marketing operations stack" (Section 11) maps these to AARRR stages.
 
 The plan is **opinionated about which skills serve which stages.** Full mapping in `references/ops-stack-mapping.md`.
@@ -261,7 +261,7 @@ The full schema for `progress.md` and the resumption decision tree live in `refe
 
 ## Related skills
 
-- **`contesto-aziendale`** — Run first. Captures positioning, ICP, voice in `marketing/contesto.md` so every section of the plan references the same foundation.
+- **`contesto-aziendale`** - Run first. Captures positioning, ICP, voice in the shared Brain Living Knowledge so every section of the plan references the same foundation.
 - **`marketing-ideas`** — Source of the 139 tactics in Section 12.
 - **`customer-research`** — Deepens the ICP and voice-of-customer inputs that feed Section 2 (Strategic frame).
 - **`onboarding`** — Deep work on Section 5 (Activation).

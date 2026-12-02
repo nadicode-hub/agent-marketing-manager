@@ -6,7 +6,7 @@ Help local customers find the right business and turn searches into qualified ca
 
 ## Start With the Business Model
 
-Read existing product context at `marketing/contesto.md`. Ask only for missing facts relevant to the request:
+Read existing company and product context from the shared Brain Living Knowledge (`company_brain_knowledge` and `company_documents_search` via `tool_call`). Ask only for missing facts relevant to the request:
 
 - Business type: customers visit a storefront, staff travel to customers, both, or online only.
 - Actual operating locations, staffed hours, service coverage, services, and capacity.
